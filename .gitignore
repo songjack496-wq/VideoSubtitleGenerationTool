@@ -1,0 +1,34 @@
+# Python env and caches
+.python311/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build and packaging outputs
+build/
+dist/
+*.spec.bak
+python-*.exe
+python-*.zip
+get-pip.py
+subgen/bin/ffmpeg.exe
+subgen/assets/models/*.pt
+!subgen/assets/models/.gitkeep
+
+# Runtime and test outputs
+.runtime_bin/
+test_artifacts/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
